@@ -1,15 +1,11 @@
 [
     {
+        "name": "server 2",
+        "url": "https://live3979.zundrixmediapipeline.com/live/channel2.m3u8"
+    },
+    {
         "name": "server 4",
         "url": "https://live3979.zundrixmediapipeline.com/live/channel4.m3u8"
-    },
-    {
-        "name": "server 7",
-        "url": "https://live3979.zundrixmediapipeline.com/live/channel7.m3u8"
-    },
-    {
-        "name": "server 10",
-        "url": "https://live3979.zundrixmediapipeline.com/live/channel10.m3u8"
     },
     {
         "name": "server 13",
@@ -34,5 +30,9 @@
     {
         "name": "server 32",
         "url": "https://live3979.zundrixmediapipeline.com/live/channel32.m3u8"
+    },
+    {
+        "name": "server 33",
+        "url": "https://live3979.zundrixmediapipeline.com/live/channel33.m3u8"
     }
 ]
