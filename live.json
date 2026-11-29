@@ -20,10 +20,6 @@
         "url": "https://live3979.zundrixmediapipeline.com/live/channel20.m3u8"
     },
     {
-        "name": "server 21",
-        "url": "https://live3979.zundrixmediapipeline.com/live/channel21.m3u8"
-    },
-    {
         "name": "server 25",
         "url": "https://live3979.zundrixmediapipeline.com/live/channel25.m3u8"
     },
@@ -34,9 +30,5 @@
     {
         "name": "server 32",
         "url": "https://live3979.zundrixmediapipeline.com/live/channel32.m3u8"
-    },
-    {
-        "name": "server 33",
-        "url": "https://live3979.zundrixmediapipeline.com/live/channel33.m3u8"
     }
 ]
