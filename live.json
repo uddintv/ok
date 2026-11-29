@@ -1,9 +1,5 @@
 [
     {
-        "name": "server 1",
-        "url": "https://live3979.zundrixmediapipeline.com/live/channel1.m3u8"
-    },
-    {
         "name": "server 2",
         "url": "https://live3979.zundrixmediapipeline.com/live/channel2.m3u8"
     },
@@ -78,5 +74,9 @@
     {
         "name": "server 32",
         "url": "https://live3979.zundrixmediapipeline.com/live/channel32.m3u8"
+    },
+    {
+        "name": "server 33",
+        "url": "https://live3979.zundrixmediapipeline.com/live/channel33.m3u8"
     }
 ]
