@@ -17,6 +17,10 @@
     },
     {
         "name": "sports_bd 5",
+        "url": "https://live3979.zundrixmediapipeline.com/live/channel32.m3u8"
+    },
+    {
+        "name": "sports_bd 6",
         "url": "https://live3979.zundrixmediapipeline.com/live/channel33.m3u8"
     }
 ]
