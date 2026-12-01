@@ -10,7 +10,7 @@ BASE = "https://live3979.zundrixmediapipeline.com/live/"
 # মোট ৩০টি M3U8 চ্যানেল
 channels = [
     {
-        "name": f"server {i}",
+        "name": f"sports_bd {i}",
         "url": f"{BASE}channel{i}.m3u8"
     }
    # for i in range(1, 31)
@@ -150,12 +150,17 @@ with ThreadPoolExecutor(max_workers=5) as executor:
 
 
 # শুধু LIVE চ্যানেল
+# live_links = [  result for result in results if result is not None ]
 live_links = [
-    result
-    for result in results
-    if result is not None
+    {
+        "name": f"sports_bd {i}",
+        "url": result["url"]
+    }
+    for i, result in enumerate(
+        [r for r in results if r is not None],
+        start=1
+    )
 ]
-
 
 # API-compatible JSON Array
 with open("live.json", "w", encoding="utf-8") as f:
