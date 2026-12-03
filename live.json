@@ -1,22 +1,14 @@
 [
     {
         "name": "sports_bd 1",
-        "url": "https://live3979.zundrixmediapipeline.com/live/channel7.m3u8"
-    },
-    {
-        "name": "sports_bd 2",
         "url": "https://live3979.zundrixmediapipeline.com/live/channel8.m3u8"
     },
     {
-        "name": "sports_bd 3",
-        "url": "https://live3979.zundrixmediapipeline.com/live/channel22.m3u8"
-    },
-    {
-        "name": "sports_bd 4",
+        "name": "sports_bd 2",
         "url": "https://live3979.zundrixmediapipeline.com/live/channel28.m3u8"
     },
     {
-        "name": "sports_bd 5",
+        "name": "sports_bd 3",
         "url": "https://live3979.zundrixmediapipeline.com/live/channel29.m3u8"
     }
 ]
