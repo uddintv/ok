@@ -5,23 +5,23 @@
     },
     {
         "name": "sports_bd 2",
-        "url": "https://live3979.zundrixmediapipeline.com/live/channel4.m3u8"
+        "url": "https://live3979.zundrixmediapipeline.com/live/channel3.m3u8"
     },
     {
         "name": "sports_bd 3",
-        "url": "https://live3979.zundrixmediapipeline.com/live/channel6.m3u8"
+        "url": "https://live3979.zundrixmediapipeline.com/live/channel4.m3u8"
     },
     {
         "name": "sports_bd 4",
-        "url": "https://live3979.zundrixmediapipeline.com/live/channel7.m3u8"
+        "url": "https://live3979.zundrixmediapipeline.com/live/channel6.m3u8"
     },
     {
         "name": "sports_bd 5",
-        "url": "https://live3979.zundrixmediapipeline.com/live/channel8.m3u8"
+        "url": "https://live3979.zundrixmediapipeline.com/live/channel7.m3u8"
     },
     {
         "name": "sports_bd 6",
-        "url": "https://live3979.zundrixmediapipeline.com/live/channel9.m3u8"
+        "url": "https://live3979.zundrixmediapipeline.com/live/channel8.m3u8"
     },
     {
         "name": "sports_bd 7",
@@ -41,46 +41,54 @@
     },
     {
         "name": "sports_bd 11",
-        "url": "https://live3979.zundrixmediapipeline.com/live/channel17.m3u8"
+        "url": "https://live3979.zundrixmediapipeline.com/live/channel14.m3u8"
     },
     {
         "name": "sports_bd 12",
-        "url": "https://live3979.zundrixmediapipeline.com/live/channel19.m3u8"
+        "url": "https://live3979.zundrixmediapipeline.com/live/channel17.m3u8"
     },
     {
         "name": "sports_bd 13",
-        "url": "https://live3979.zundrixmediapipeline.com/live/channel20.m3u8"
+        "url": "https://live3979.zundrixmediapipeline.com/live/channel18.m3u8"
     },
     {
         "name": "sports_bd 14",
-        "url": "https://live3979.zundrixmediapipeline.com/live/channel23.m3u8"
+        "url": "https://live3979.zundrixmediapipeline.com/live/channel19.m3u8"
     },
     {
         "name": "sports_bd 15",
-        "url": "https://live3979.zundrixmediapipeline.com/live/channel24.m3u8"
+        "url": "https://live3979.zundrixmediapipeline.com/live/channel20.m3u8"
     },
     {
         "name": "sports_bd 16",
-        "url": "https://live3979.zundrixmediapipeline.com/live/channel25.m3u8"
+        "url": "https://live3979.zundrixmediapipeline.com/live/channel23.m3u8"
     },
     {
         "name": "sports_bd 17",
-        "url": "https://live3979.zundrixmediapipeline.com/live/channel27.m3u8"
+        "url": "https://live3979.zundrixmediapipeline.com/live/channel24.m3u8"
     },
     {
         "name": "sports_bd 18",
-        "url": "https://live3979.zundrixmediapipeline.com/live/channel28.m3u8"
+        "url": "https://live3979.zundrixmediapipeline.com/live/channel25.m3u8"
     },
     {
         "name": "sports_bd 19",
-        "url": "https://live3979.zundrixmediapipeline.com/live/channel29.m3u8"
+        "url": "https://live3979.zundrixmediapipeline.com/live/channel27.m3u8"
     },
     {
         "name": "sports_bd 20",
-        "url": "https://live3979.zundrixmediapipeline.com/live/channel32.m3u8"
+        "url": "https://live3979.zundrixmediapipeline.com/live/channel28.m3u8"
     },
     {
         "name": "sports_bd 21",
+        "url": "https://live3979.zundrixmediapipeline.com/live/channel29.m3u8"
+    },
+    {
+        "name": "sports_bd 22",
+        "url": "https://live3979.zundrixmediapipeline.com/live/channel32.m3u8"
+    },
+    {
+        "name": "sports_bd 23",
         "url": "https://live3979.zundrixmediapipeline.com/live/channel33.m3u8"
     }
 ]
