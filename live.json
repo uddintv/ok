@@ -13,15 +13,15 @@
     },
     {
         "name": "sports_bd 4",
-        "url": "https://live3979.zundrixmediapipeline.com/live/channel17.m3u8"
+        "url": "https://live3979.zundrixmediapipeline.com/live/channel11.m3u8"
     },
     {
         "name": "sports_bd 5",
-        "url": "https://live3979.zundrixmediapipeline.com/live/channel18.m3u8"
+        "url": "https://live3979.zundrixmediapipeline.com/live/channel17.m3u8"
     },
     {
         "name": "sports_bd 6",
-        "url": "https://live3979.zundrixmediapipeline.com/live/channel19.m3u8"
+        "url": "https://live3979.zundrixmediapipeline.com/live/channel21.m3u8"
     },
     {
         "name": "sports_bd 7",
@@ -34,9 +34,5 @@
     {
         "name": "sports_bd 9",
         "url": "https://live3979.zundrixmediapipeline.com/live/channel31.m3u8"
-    },
-    {
-        "name": "sports_bd 10",
-        "url": "https://live3979.zundrixmediapipeline.com/live/channel32.m3u8"
     }
 ]
